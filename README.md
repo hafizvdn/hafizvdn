@@ -37,6 +37,12 @@ Here are a few projects that best represent my work and capabilities.
 * **Repository:** 
 * **Live Demo:** Otw
 ---
+### 3. minute meeting ai for internal use
+* **Description:*whisper and pyannote* 
+* **Tech Stack:** Laravel python
+* **Repository:** 
+* **Live Demo:** Otw
+---
 ## 📈 My GitHub Activity
 
 I am committed to consistent coding and learning. Here are my latest statistics:
