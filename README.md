@@ -1,6 +1,6 @@
-# Hi, I'm Wan Ahmad Hafizuddin 👋
+# Hi, I'm Wan Ahmad Hafizuddin 
 
-### 👨‍💻 Developer, Building Scalable Solutions & Elegant UIs
+###  Developer, Building Scalable Solutions & Elegant UIs
 
 > **Hello, let's connect and build something great together!**
 >
